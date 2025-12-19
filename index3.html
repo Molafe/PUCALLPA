@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMIDAS TÍPICAS</title>
+    <link rel="stylesheet" href="css/deco2.css">
+</head>
+<body>
+    <div class="fondo"></div>
+    
+    <div class="contenedor-principal">
+        <h1 class="titulo">COMIDAS TÍPICAS</h1>
+        
+        <!-- Vista de cuadrícula -->
+        <div id="vista-cuadricula" class="cuadricula">
+            <!-- Las tarjetas se crean con JavaScript -->
+        </div>
+        
+        <!-- Vista de detalle -->
+        <div id="vista-detalle" class="detalle">
+            <div class="contenedor-detalle" id="contenedor-detalle">
+                <h2 id="titulo-receta" class="detalle-titulo">Título de la receta</h2>
+                
+                <!-- Imagen de la receta -->
+                <img id="imagen-receta" class="detalle-imagen" src="" alt="Imagen de la receta">
+                
+                <div class="seccion">
+                    <div class="info-receta">
+                        <div id="info-duracion" class="info-item"></div>
+                        
+                    </div>
+                </div>
+                
+                <div class="seccion">
+                    <h3 class="subtitulo">QUE PUEDES HACER</h3>
+                    <ul id="lista-ingredientes" class="lista-ingredientes"></ul>
+                </div>
+                
+                <div class="seccion">
+                    <h3 class="subtitulo">CONTIENE</h3>
+                    <ol id="lista-procedimiento" class="lista-procedimiento"></ol>
+                </div>
+            </div>
+            
+            <div class="botones">
+                <button onclick="itemAnterior()" class="boton">← Anterior</button>
+                <button onclick="volverACuadricula()" class="boton boton-volver">Volver a inicio   </button>
+                <button onclick="itemSiguiente()" class="boton">Siguiente →</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript/api.js"></script>
+</body>
+</html>

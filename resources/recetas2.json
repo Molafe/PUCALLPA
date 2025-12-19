@@ -1,0 +1,76 @@
+{
+  "Casa Andina Select Pucallpa": {
+    "Info": {
+      "duracion": "Estadía flexible",
+      "categoria": "Hotel 4 estrellas",
+      "descripcion": "Hotel moderno y confortable, ideal para turistas y viajeros de negocios en Pucallpa."
+    },
+    "Actividades": [
+      "Piscina al aire libre",
+      "Restaurante con comida regional",
+      "Gimnasio y sala de reuniones"
+    ],
+    "Imagen": "https://x.cdrst.com/foto/hotel-sf/1240e721/granderesp/foto-hotel-1240dc77.jpg",
+    "color": "#E3F2FD"
+  },
+
+  "Manish Hotel Ecológico": {
+    "Info": {
+      "duracion": "Estadía flexible",
+      "categoria": "Hotel ecológico",
+      "descripcion": "Hotel rodeado de naturaleza amazónica, ideal para descansar y conectar con la selva."
+    },
+    "Actividades": [
+      "Piscina natural",
+      "Caminatas ecológicas",
+      "Observación de aves"
+    ],
+    "Imagen": "https://manishhotel.com.pe/wp-content/uploads/2024/03/Manish-Piscina.jpeg",
+    "color": "#E8F5E9"
+  },
+
+  "Hospedaje El Tambo": {
+    "Info": {
+      "duracion": "Estadía flexible",
+      "categoria": "Hotel turístico",
+      "descripcion": "Hospedaje céntrico y accesible, muy popular entre visitantes nacionales."
+    },
+    "Actividades": [
+      "Descanso cómodo",
+      "Acceso rápido al centro",
+      "Atención personalizada"
+    ],
+    "Imagen": "https://media-cdn.tripadvisor.com/media/photo-s/06/c5/3a/5c/tambo-del-inka-a-luxury.jpg",
+    "color": "#FFF3E0"
+  },
+
+  "Hotel Costa del Ucayali": {
+    "Info": {
+      "duracion": "Estadía flexible",
+      "categoria": "Hotel con vista al río",
+      "descripcion": "Hotel ubicado cerca del río Ucayali, ideal para disfrutar paisajes amazónicos."
+    },
+    "Actividades": [
+      "Vista panorámica al río",
+      "Restaurante amazónico",
+      "Zona de descanso"
+    ],
+    "Imagen": "https://www.costadelsolperu.com/wp-content/uploads/2024/07/Oferta-Pucallpa-2.jpg",
+    "color": "#FDEBD0"
+  },
+
+  "Hotel Royal Inn Pucallpa": {
+    "Info": {
+      "duracion": "Estadía flexible",
+      "categoria": "Hotel ejecutivo",
+      "descripcion": "Hotel moderno con servicios completos para una estadía cómoda en la ciudad."
+    },
+    "Actividades": [
+      "Desayuno incluido",
+      "Wi-Fi gratuito",
+      "Servicio de transporte"
+    ],
+    "Imagen": "https://lbcdn.airpaz.com/hotelimages/1425577/luz-de-luna-6056dbcbab3edd86a0671115ff712aff.jpg",
+    "color": "#F3E5F5"
+  }
+}

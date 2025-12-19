@@ -1,0 +1,91 @@
+{
+  "Juane": {
+    "Info": {
+      "duracion": "Preparación: 1.5 horas",
+      "categoria": "Plato típico amazónico",
+      "descripcion": "Plato tradicional de la selva peruana hecho a base de arroz, gallina y especias, envuelto en hojas de bijao."
+    },
+    "Actividades": [
+      "Degustar el plato tradicional",
+      "Conocer su origen cultural",
+      "Acompañar con chicha de jora o refresco natural"
+    ],
+    "Imagen": "https://blog.casa-andina.com/wp-content/uploads/2020/10/casa-andina-hotel-pucallpa-casa-andina-pucallpa-hoteles-en-pucallpa-viajes-a-pucallpa-turismo-en-pucallpa-yarinacocha-Juane-790x370-1.jpg",
+    "color": "#E8F5E9"
+  },
+
+  "Tacacho con Cecina": {
+    "Info": {
+      "duracion": "Preparación: 45 minutos",
+      "categoria": "Plato típico amazónico",
+      "descripcion": "Plátano verde asado y machacado acompañado de cecina ahumada y chorizo regional."
+    },
+    "Actividades": [
+      "Probar el tacacho recién hecho",
+      "Acompañar con cecina y chorizo",
+      "Ideal para desayunos o almuerzos"
+    ],
+    "Imagen": "https://aventuras.pe/blog/wp-content/uploads/2022/12/tacacho-con-cecina.jpg",
+    "color": "#FFF3E0"
+  },
+
+  "Patarashca": {
+    "Info": {
+      "duracion": "Preparación: 40 minutos",
+      "categoria": "Plato típico amazónico",
+      "descripcion": "Pescado fresco de río condimentado y envuelto en hojas de bijao, cocido a la parrilla."
+    },
+    "Actividades": [
+      "Degustar pescado amazónico",
+      "Conocer técnicas de cocina ancestral",
+      "Acompañar con yuca o plátano asado"
+    ],
+    "Imagen": "https://upload.wikimedia.org/wikipedia/commons/3/39/Patarashca.jpg",
+    "color": "#E3F2FD"
+  },
+
+  "Inchicapi de Gallina": {
+    "Info": {
+      "duracion": "Preparación: 1 hora",
+      "categoria": "Sopa típica amazónica",
+      "descripcion": "Sopa espesa preparada con gallina, maní molido y especias amazónicas."
+    },
+    "Actividades": [
+      "Disfrutar una sopa tradicional",
+      "Ideal para días frescos",
+      "Conocer sabores ancestrales"
+    ],
+    "Imagen": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/D6JQVSSVLFCSTMTSV6PVM4PNQA.jpg",
+    "color": "#F3E5F5"
+  },
+
+  "Chapo": {
+    "Info": {
+      "duracion": "Preparación: 20 minutos",
+      "categoria": "Bebida típica",
+      "descripcion": "Bebida tradicional amazónica hecha a base de plátano maduro cocido y triturado."
+    },
+    "Actividades": [
+      "Probar bebida energética natural",
+      "Ideal para el desayuno",
+      "Conocer costumbres amazónicas"
+    ],
+    "Imagen": "https://blog.casa-andina.com/wp-content/uploads/2020/10/casa-andina-hotel-pucallpa-casa-andina-pucallpa-hoteles-en-pucallpa-viajes-a-pucallpa-turismo-en-pucallpa-yarinacocha-Tacacho-790x370-1.jpg",
+    "color": "#FFFDE7"
+  },
+
+  "Masato": {
+    "Info": {
+      "duracion": "Fermentación: varios días",
+      "categoria": "Bebida ancestral",
+      "descripcion": "Bebida tradicional amazónica fermentada a base de yuca, muy popular en comunidades nativas."
+    },
+    "Actividades": [
+      "Degustar bebida tradicional",
+      "Conocer rituales amazónicos",
+      "Compartir en reuniones comunitarias"
+    ],
+    "Imagen": "https://elcomercio.pe/resizer/IwJFa9sDfJKz-NTwl67BSjP6hjU=/1200x680/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/AAQ2QRC4XNARRALCH4XJSTNXZ4.png",
+    "color": "#FBE9E7"
+  }
+}

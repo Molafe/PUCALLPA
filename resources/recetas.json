@@ -1,0 +1,61 @@
+{
+  "Yarinacocha": {
+    "Info": {
+      "duracion": "2-3 horas",
+      "categoria": "Lago y Naturaleza",
+      "descripcion": "Un lago rodeado de naturaleza donde se pueden realizar paseos en bote y observar aves y fauna local."
+    },
+    "Actividades": [
+      "Paseos en bote por el lago",
+      "Observación de aves",
+      "Visita a comunidades nativas cercanas"
+    ],
+    "Imagen": "https://dikatravelperu.travel/wp-content/uploads/2023/05/PUCALLPA.jpg",
+    "color": "#D0F0C0"
+  },
+
+  "Parque Natural Comunidades Nativas": {
+    "Info": {
+      "duracion": "3-4 horas",
+      "categoria": "Naturaleza y Cultura",
+      "descripcion": "Parque que combina naturaleza amazónica con la cultura de las comunidades nativas de la región."
+    },
+    "Actividades": [
+      "Recorridos guiados por la selva",
+      "Aprender sobre plantas medicinales",
+      "Interacción con comunidades nativas"
+    ],
+    "Imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS09HokTFkYQmV-LSpwZQ9w5pkn0uEuvuI4ew&s",
+    "color": "#E0F7FA"
+  },
+
+  "Catedral de Pucallpa": {
+    "Info": {
+      "duracion": "30-45 minutos",
+      "categoria": "Arquitectura y Cultura",
+      "descripcion": "Catedral moderna ubicada en el centro de Pucallpa, un ícono religioso y arquitectónico de la ciudad."
+    },
+    "Actividades": [
+      "Visita a la iglesia y sus alrededores",
+      "Tomar fotografías",
+      "Participar en ceremonias religiosas"
+    ],
+    "Imagen": "https://upload.wikimedia.org/wikipedia/commons/3/39/Catedral_de_la_Inmaculada_Concepci%C3%B3n-Pucallpa.jpg",
+    "color": "#FFF0B3"
+  },
+
+  "Malecón Grau": {
+    "Info": {
+      "duracion": "1-2 horas",
+      "categoria": "Paseo y Recreación",
+      "descripcion": "Un malecón a la orilla del río Ucayali, ideal para caminar, descansar y disfrutar de la puesta de sol."
+    },
+    "Actividades": [
+      "Pasear por el malecón",
+      "Disfrutar de comida callejera",
+      "Ver atardeceres sobre el río"
+    ],
+    "Imagen": "https://constructivo.com/imgPosts/15632852938ZBTzmvY.jpg",
+    "color": "#FDEBD0"
+  }
+}

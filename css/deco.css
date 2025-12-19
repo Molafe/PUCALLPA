@@ -1,0 +1,97 @@
+        /* Estilos generales */
+        body {
+            background-image: url("PUCA.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        
+        /* Fondo desenfocado */
+        .fondo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("PUCA.png");
+            background-size: cover;
+            filter: blur(5px);
+            z-index: -1;
+        }
+        
+        /* Título principal */
+        .titulo {
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 4px black;
+            font-size: 100px;
+            margin: 20px 0;
+        }
+
+.contenedor-tarjetas {
+  text-align: center;  /* Esto centra las tarjetas porque son inline-block */
+  padding: 20px;
+}
+
+a.tarjeta-turismo, a.tarjeta-comida, a.tarjeta-hotel {
+  display: inline-block;   /* Importante para que respondan al text-align */
+  vertical-align: top;     /* Para que se alineen arriba */
+  margin: 10px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  max-width: 400px;        /* Tamaño máximo para que no se estiren */
+  width: 100%;             /* para que el contenido interno ocupe el ancho */
+  box-sizing: border-box;  /* que el padding no aumente el ancho */
+  margin-left: 37%;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 10px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;  /* Que ocupe toda la altura del enlace */
+  
+}
+
+a.tarjeta-turismo:hover .tarjeta,
+a.tarjeta-comida:hover .tarjeta,
+a.tarjeta-hotel:hover .tarjeta {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+}
+
+a.tarjeta-turismo img,
+a.tarjeta-comida img,
+a.tarjeta-hotel img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+  height: 150px;
+}
+
+a.tarjeta-turismo h2,
+a.tarjeta-comida h2,
+a.tarjeta-hotel h2 {
+  margin: 10px 0 5px 0;
+  font-size: 22px;
+}
+
+a.tarjeta-turismo p,
+a.tarjeta-comida p,
+a.tarjeta-hotel p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+a.tarjeta-turismo p span,
+a.tarjeta-comida p span,
+a.tarjeta-hotel p span {
+  margin-left: 10px;
+}
